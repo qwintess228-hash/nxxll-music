@@ -1,0 +1,3 @@
+-keep class com.aura.music.online.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
